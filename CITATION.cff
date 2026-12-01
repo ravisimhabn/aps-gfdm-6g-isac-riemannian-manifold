@@ -1,0 +1,33 @@
+cff-version: 1.2.0
+message: "If you use this simulation code, please cite both the software and the published paper below."
+authors:
+  - family-names: "N"
+    given-names: "Ravisimha B"
+  - family-names: "S"
+    given-names: "Guruprasad"
+  - family-names: "Lingadevaru"
+    given-names: "Purushottama"
+title: "Python Simulation Code for Adaptive Subcarrier Pulse Shaping in GFDM-Based 6G ISAC"
+version: 1.0.0
+date-released: 2026-11-13
+url: "https://github.com/ravisimhabn"
+preferred-citation:
+  type: article
+  authors:
+    - family-names: "N"
+      given-names: "Ravisimha B"
+    - family-names: "S"
+      given-names: "Guruprasad"
+    - family-names: "Lingadevaru"
+      given-names: "Purushottama"
+  title: "Adaptive subcarrier pulse shaping for GFDM-based 6G ISAC: Riemannian manifold PAPR reduction and power allocation"
+  journal: "Engineering Research Express"
+  publisher:
+    name: "IOP Publishing"
+  volume: 8
+  issue: 22
+  pages: "225333"
+  year: 2026
+  month: 11
+  doi: "10.1088/2631-8695/aec100"
+  url: "https://doi.org/10.1088/2631-8695/aec100"
